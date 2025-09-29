@@ -1,0 +1,171 @@
+
+
+:root{
+  --bg:#0f1220;
+  --card:#171a2b;
+  --accent:#6ee7ff;
+  --accent-2:#a78bfa;
+  --text:#e7e9f5;
+  --muted:#a6adbb;
+  --ok:#34d399;
+  --warn:#f59e0b;
+  --danger:#ef4444;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+*{ box-sizing:border-box; }
+html, body { margin:0; padding:0; }
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Helvetica Neue", sans-serif;
+  background: radial-gradient(1200px 800px at 20% -10%, rgba(167,139,250,.18), transparent 40%),
+              radial-gradient(1200px 800px at 100% 0%, rgba(110,231,255,.12), transparent 35%),
+              var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+
+.container{
+  width:min(1100px, 92vw);
+  margin:0 auto;
+  padding: 100px 0 48px; 
+}
+
+
+.header{
+  position:fixed;
+  top:0; left:0; right:0;
+  backdrop-filter: blur(10px);
+  background: rgba(15,18,32,.7);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  z-index:1000;
+}
+.nav{
+  width:min(1100px, 92vw);
+  margin:0 auto;
+  display:flex;            
+  align-items:center;
+  justify-content:space-between;
+  padding: 14px 0;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:700;
+  letter-spacing:.4px;
+}
+.brand .logo{ width:36px; height:36px; border-radius:10px; box-shadow: var(--shadow); object-fit:cover; } 
+.menu{
+  display:flex;            
+  gap: 16px;
+}
+.menu a{
+  color:var(--text);
+  text-decoration:none;
+  padding:10px 14px;
+  border-radius:10px;
+  transition: transform .15s ease, background .15s ease, color .15s ease;
+}
+.menu a:hover{
+  background: rgba(110,231,255,.12);   
+  color:white;
+  transform: translateY(-2px);
+}
+
+.hero{
+  display:grid;             
+  grid-template-columns: 1.2fr 1fr;
+  gap:28px;
+  align-items:center;
+}
+.card{
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius:18px;
+  padding:22px;
+  box-shadow: var(--shadow);
+}
+.tag{
+  display:inline-flex; align-items:center; gap:8px;
+  background: rgba(110,231,255,.12);
+  color:#cffafe;
+  padding:6px 10px; border-radius:999px; font-size:12px; letter-spacing:.3px;
+}
+h1{ font-size: clamp(28px, 3.6vw, 44px); margin:10px 0 6px; }
+h2{ font-size: clamp(22px, 2.4vw, 32px); margin:0 0 6px; }
+p.lead{ color:var(--muted); margin:0 0 10px; }
+
+
+.btn{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:12px 16px; border-radius:12px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border:0; color:#0b0f1a; font-weight:700; text-decoration:none;
+  box-shadow: var(--shadow);
+  transition: transform .15s ease, filter .15s ease;
+}
+.btn:hover{ transform: translateY(-2px); filter: brightness(1.07); }
+.btn.secondary{ 
+  background: transparent; 
+  color: var(--text);
+  border:1px solid rgba(255,255,255,.14);
+}
+
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap:16px;
+}
+.product{
+  grid-column: span 4;
+  display:flex; flex-direction:column; gap:10px;
+}
+.product .img{
+  width:100%; aspect-ratio: 4/3; border-radius:14px; overflow:hidden;
+  background: #0b0e1a;
+  border:1px solid rgba(255,255,255,.06);
+}
+.product h3{ margin: 0; font-size:18px; }
+.price{ color: #ffffff; font-weight:700; font-style: italic; }
+.kicker{ color: var(--muted); font-size: 13px; }
+
+.form{
+  display:grid; gap:12px;
+}
+.input, .textarea{
+  width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.12);
+  background:#0c1120; color:var(--text);
+}
+.textarea{ min-height:120px; }
+
+
+.footer{
+  margin-top:48px;
+  padding:28px 0 48px;
+  color:var(--muted);
+  border-top:1px solid rgba(255,255,255,.06);
+}
+
+
+.row{
+  display:flex; gap:12px; flex-wrap:wrap;
+}
+.badge{ padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.14); color:var(--muted); }
+.small{ font-size: 13px; color: var(--muted); }
+.hidden{ display:none !important; }
+
+@media (max-width: 900px){
+  .hero{ grid-template-columns: 1fr; }
+  .product{ grid-column: span 6; }
+}
+@media (max-width: 600px){
+  .product{ grid-column: span 12; }
+  .menu{ gap:8px; }
+  .menu a{ padding:8px 10px; }
+}
+
+figure.product-media{ margin:0; }
+figure.product-media img{ width:100%; height:100%; object-fit:cover; border-radius:14px; display:block; }
+figure.product-media figcaption{ margin-top:8px; font-size:13px; color:var(--muted); }

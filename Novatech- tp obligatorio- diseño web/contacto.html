@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto · NovaTech</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <header class="header">
+    <nav class="nav" aria-label="Principal">
+      <div class="brand">
+        <img class="logo" src="assets/logo.png" alt="NovaTech" />
+        <span>NovaTech</span>
+      </div>
+      <div class="menu">
+        <a href="index.html" >Inicio</a>
+        <a href="productos.html" >Productos</a>
+        <a href="promociones.html" >Promociones</a>
+        <a href="contacto.html" class="current">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contacto</h1>
+    <p class="lead">Escribinos desde el formulario o encontranos en el Centro Comercial Aurora, Local 112.</p>
+    <form class="form" action="#" method="post" onsubmit="alert('Mensaje enviado (simulado). ¡Gracias!'); return false;">
+      <div class="row">
+        <input class="input" type="text" name="nombre" placeholder="Nombre" required />
+        <input class="input" type="email" name="email" placeholder="Email" required />
+      </div>
+      <textarea class="textarea" name="mensaje" placeholder="Tu mensaje..." required></textarea>
+      <div class="row">
+        <a href="https://instagram.com" class="badge">Instagram</a>
+        <a href="https://facebook.com" class="badge">Facebook</a>
+        <a href="https://wa.me/5491155555555" class="badge">WhatsApp</a>
+      </div>
+      <button class="btn" type="submit">Enviar</button>
+      <a class="btn secondary" href="index.html">Volver al inicio</a>
+    </form>
+
+    <section style="margin-top:30px">
+      <h2>Datos del local</h2>
+      <ul class="small">
+        <li>Dirección: Av. Siempre Viva 742 — Centro Comercial Aurora (Local 112)</li>
+        <li>Teléfono: +54 9 11 5555-5555</li>
+        <li>Horarios: Lunes a Domingo de 10:00 a 22:00</li>
+      </ul>
+      <div class="card small">*Este es un proyecto académico — no envía mensajes reales.</div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <span class="badge">Dirección: Local 112, Centro Comercial Aurora</span>
+        <span class="badge">Tel: +54 9 11 5555-5555</span>
+        <span class="badge">Horarios: Lun-Dom 10:00 a 22:00</span>
+      </div>
+      <p class="small">© 2025 NovaTech SRL — Proyecto académico.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

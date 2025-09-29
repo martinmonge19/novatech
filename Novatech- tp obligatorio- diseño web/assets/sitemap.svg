@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" rx="24" fill="#0b0e1a"/>
+  <g fill="none" stroke="#6ee7ff" stroke-width="2">
+    <rect x="350" y="30" width="200" height="70" rx="12" fill="#171a2b"/>
+    <rect x="60" y="250" width="200" height="70" rx="12" fill="#171a2b"/>
+    <rect x="350" y="250" width="200" height="70" rx="12" fill="#171a2b"/>
+    <rect x="640" y="250" width="200" height="70" rx="12" fill="#171a2b"/>
+  </g>
+  <g stroke="#6ee7ff">
+    <line x1="450" y1="100" x2="160" y2="250"/>
+    <line x1="450" y1="100" x2="450" y2="250"/>
+    <line x1="450" y1="100" x2="740" y2="250"/>
+  </g>
+  <g fill="#e7e9f5" font-family="Segoe UI, Roboto, Arial" font-size="20">
+    <text x="450" y="75" text-anchor="middle">Inicio</text>
+    <text x="160" y="292" text-anchor="middle">Productos</text>
+    <text x="450" y="292" text-anchor="middle">Promociones</text>
+    <text x="740" y="292" text-anchor="middle">Contacto</text>
+  </g>
+  <g fill="#a6adbb" font-size="14" font-family="Segoe UI, Roboto, Arial">
+    <text x="450" y="570" text-anchor="middle">Mapa de sitio — NovaTech</text>
+  </g>
+</svg>
